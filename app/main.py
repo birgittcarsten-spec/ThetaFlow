@@ -7,8 +7,8 @@ Requirements: 9.7
 import streamlit as st
 from datetime import datetime
 
-from app.pipeline import get_pipeline
 
+from pipeline import get_pipeline
 
 def init_session_state():
     """Session State initialisieren und Pipeline starten.
